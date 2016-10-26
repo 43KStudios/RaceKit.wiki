@@ -1,5 +1,5 @@
-## RaceKitSampleMap
-The sample map gives you an overview of everything RaceKit offers along with all the sample assets. It's ready to go for multiplayer. 
+## Overview map
+The overview map gives you a sample of everything RaceKit offers along with all the sample assets. It's ready to go for multiplayer. 
 
 ## CountdownLight
 The countdown light is an actor that shows an example of creating a new actor that interacts with RaceKit.  This actor subscribes to the countdown event dispatcher on the manager in the level and when a countdown second is fired it shows and then dims a red light, and then when the race is started it shows and dims a green light
